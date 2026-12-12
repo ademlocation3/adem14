@@ -1,0 +1,6 @@
+{
+  "name": "صدى المقنين — الأرشيف الصوتي العلمي للحسون",
+  "description": "مكتبة علمية وأرشيف صوتي مفتوح لتغريد الحسون والطيور المرافقة مع تحليل الطيف الترددي والتعرف بالذكاء الاصطناعي وسجل التوثيق الجزائري.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
